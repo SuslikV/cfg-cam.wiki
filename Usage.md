@@ -43,4 +43,16 @@ The application will run in a small black window that immediately closes. New fi
     save all devices settings.cmd
     WebCameraConfig.exe
 
-All device current settings (that are now supported by the cfg-cam) were saved.
+All device current settings (that are supported by the cfg-cam) were saved.
+
+
+
+### Apply saved settings ###
+
+To apply settings saved in p.6:
+
+7. Connect USB web-camera device to the PC and run any application (Skype setting, OBS Studio video device properties etc.) that will show the camera image on the screen (camera's led will lights on).
+
+8. In file explorer of Windows double-click (or just hit <kbd>Enter</kbd> button) over the `WebCameraConfig.exe` file that lies at the same folder as `cam_sett.cfg` from p.6.
+
+The application will run in a small black window that immediately closes. All device saved settings were applied.
