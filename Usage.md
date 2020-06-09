@@ -56,3 +56,9 @@ To apply settings saved in p.6:
 8. In file explorer of Windows double-click (or just hit <kbd>Enter</kbd> button) over the `WebCameraConfig.exe` file that lies at the same folder as `cam_sett.cfg` from p.6.
 
 The application will run in a small black window that immediately closes. All device saved settings were applied.
+
+
+
+### More info ###
+
+See [Advanced Usage](https://github.com/SuslikV/cfg-cam/wiki/Usage-(Advanced))
