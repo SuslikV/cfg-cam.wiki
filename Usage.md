@@ -1,6 +1,6 @@
 # First run of the application #
 
-1. Download application's file with `.exe` extension (or unpack `.7z` archive with the [7-zip](https://www.7-zip.org/) archiver)
+1. Download application's file with the `.exe` extension - https://github.com/SuslikV/cfg-cam/releases (or unpack the `.7z` archive with the [7-zip](https://www.7-zip.org/) archiver)
 2. Place `WebCameraConfig.exe` file to any new empty folder you have access to. For example make the: `C:\My programs\WebCameraConfig` folder.
 
 Now you can use cmd line to enter commands manually, but better to prepare few `.cmd` files to run them by double-click or just <kbd>Enter</kbd> button any time later.
